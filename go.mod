@@ -2,7 +2,7 @@ module cli
 
 go 1.25.0
 
-require github.com/skrpc2/client v0.0.0-20260802062310-861ea882eb44
+require github.com/skrpc2/client v0.0.0-20260802141719-9fbf33c14173
 
 require (
 	github.com/apache/fory/go/fory v1.5.0 // indirect
